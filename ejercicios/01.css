@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #348;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+li {
+    background-color:   
+ #f0f0f0;
+    border: 1px solid #787;
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+    text-align: center;
+    cursor: pointer;
+}
+
+li:hover {
+    background-color: #151;
+}

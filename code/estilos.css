@@ -1,0 +1,59 @@
+/* Main css */
+
+* {
+    text-align: center;
+    align-items: center;
+    padding-top: 0px;
+}
+
+body {
+    background-color: rgba(8, 0, 117, 0.696);
+}
+
+.Title {
+    padding-top: 220px;
+    font-size: 40px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(255, 255, 255);
+}
+
+.Btn {
+    width: 200px;
+    height: 60px;
+    background-color: rgba(10, 0, 99, 0.642);
+    border-width: 0;
+    border-radius: 10px;
+    transition: all ease-in .1s;
+}
+
+.Btn:hover {
+    width: 250px;
+    height: 61px;
+    background-color: rgba(0, 2, 131, 0.642);
+}
+
+.Btn p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+}
+
+
+/* Input Css*/
+
+.Input {
+    width: 200px;
+    height: 30px;
+}
+
+/* Mouse Event */
+
+.RandomText {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.947);
+}
+
+/* On click event */
